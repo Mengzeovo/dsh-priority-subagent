@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Subagent Priority Routing",
+    "description": "Ranked automatic model queue and per-route reasoning effort preferences for DeepSeek Harness 0.3 PTC subagent delegation, integrated into the official Subagent settings page with official defaultModel fallback."
+  }
+}

@@ -1,0 +1,4 @@
+# Host settings only. Enable ranked automatic delegation with a reviewed local PTC overlay bundle.
+- insert:
+    - id: priority-subagent
+      name: dsh-priority-subagent

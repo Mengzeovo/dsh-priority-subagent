@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="8" y1="6" x2="56" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E3A8A"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="topBar" x1="20" y1="18" x2="48" y2="18" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#818CF8"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="url(#bg)"/>
+  <rect x="2.75" y="2.75" width="58.5" height="58.5" rx="13.25" stroke="#93C5FD" stroke-opacity="0.22" stroke-width="1.5"/>
+  <!-- Priority rail and ranked candidate bars -->
+  <path d="M16 18V46" stroke="#64748B" stroke-width="2.2" stroke-linecap="round"/>
+  <circle cx="16" cy="20" r="4" fill="#38BDF8"/>
+  <circle cx="16" cy="33" r="3.2" fill="#94A3B8"/>
+  <circle cx="16" cy="46" r="3.2" fill="#64748B"/>
+  <!-- #1 active candidate -->
+  <rect x="25" y="15.5" width="25" height="9" rx="4.5" fill="url(#topBar)"/>
+  <path d="M43 20H46.5M45 18.2L46.8 20L45 21.8" stroke="#0F172A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- #2 candidate -->
+  <rect x="25" y="29" width="21" height="8" rx="4" fill="#334155" stroke="#94A3B8" stroke-opacity="0.45" stroke-width="1.2"/>
+  <rect x="29.5" y="32" width="11" height="2" rx="1" fill="#CBD5E1"/>
+  <!-- #3 candidate -->
+  <rect x="25" y="42" width="16" height="8" rx="4" fill="#1E293B" stroke="#64748B" stroke-opacity="0.55" stroke-width="1.2"/>
+  <rect x="29.5" y="45" width="7" height="2" rx="1" fill="#94A3B8"/>
+</svg>
