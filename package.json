@@ -3,7 +3,7 @@
   "version": "1.1.0",
   "description": "Ranked automatic model queue and per-route reasoning effort preferences for DeepSeek Harness 0.3 PTC subagent delegation, integrated into the official Subagent settings page with official defaultModel fallback.",
   "type": "module",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "author": {
     "name": "Mengzeovo",
     "url": "https://github.com/Mengzeovo"

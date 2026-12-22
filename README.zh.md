@@ -160,4 +160,4 @@ powershell -ExecutionPolicy Bypass -File ./scripts/check-host.ps1
 
 ## 开源协议
 
-[MIT](LICENSE)
+[MITNC-1.0（MIT + No Claude）](LICENSE)：除 Anthropic, PBC 及其关联方等排除对象外，授予与 MIT 相同的权利；排除对象不获得任何授权。该许可证属于源码可用（source-available），并非 OSI 认可的开源许可证。

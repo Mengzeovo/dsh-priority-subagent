@@ -14,7 +14,7 @@ test('package.json satisfies DSH publishable bundle and client manifest conventi
   assert.equal(pkg.private, undefined, 'publishable bundle must not set private: true');
   assert.match(pkg.version, /^\d+\.\d+\.\d+(?:-[0-9A-Za-z.-]+)?$/);
   assert.equal(pkg.type, 'module');
-  assert.equal(pkg.license, 'MIT');
+  assert.equal(pkg.license, 'SEE LICENSE IN LICENSE');
   assert.equal(pkg.engines?.dsh, SUPPORTED_HOST);
   assert.equal(pkg.dsh?.manifestVersion, 1);
   assert.equal(pkg.dsh?.bundle?.patch, './cordis.patch.yml');

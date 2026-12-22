@@ -160,4 +160,4 @@ This runs against a disposable temporary profile and real shipped DSH 0.3 module
 
 ## License
 
-[MIT](LICENSE)
+[MITNC-1.0 (MIT + No Claude)](LICENSE). MIT-style rights for everyone except Anthropic, PBC and its affiliates and other Excluded Parties, who receive no license of any kind. This is a source-available license, not an OSI-approved open-source license.
